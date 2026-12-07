@@ -15,6 +15,7 @@ const excuses = [
   "Il y a deux serveurs DHCP sur le VLAN.",
   "Le mot de passe wifi a changé sans prévenir.",
   "C'est encore le DNS."
+  "C'est encore et toujours le DNS."
 ];
 
 const zoneExcuse = document.getElementById('excuse');
