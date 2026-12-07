@@ -14,7 +14,7 @@ const excuses = [
   "Le NAT a mangé le port.",
   "Il y a deux serveurs DHCP sur le VLAN.",
   "Le mot de passe wifi a changé sans prévenir.",
-  "C'est encore le DNS."
+  "C'est encore le DNS.",
   "C'est encore et toujours le DNS."
 ];
 
